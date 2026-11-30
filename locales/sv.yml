@@ -5,3 +5,18 @@
 # https://translate.discourse.org/
 
 sv:
+  showcased_categories:
+    new_post: "Skapa ämne"
+    view_more: "Visa fler"
+  theme_metadata:
+    settings:
+      show_as_sidebar: "Om inställningen aktiveras visas de utvalda ämneslistorna endast i en sidopanel på sidan Senaste."
+      filter: "Välj filter för de utvalda ämneslistorna"
+      feed_one_title: "Rubrik för den första ämneslistan"
+      feed_one_category: "En enda kategori att hämta ämnen från"
+      feed_one_tag: "Ämnen kan hämtas från flera taggar vid behov, även tillsammans med en kategori"
+      feed_two_title: "Rubrik för den andra ämneslistan"
+      feed_two_category: "En enda kategori att hämta ämnen från"
+      feed_two_tag: "Ämnen kan hämtas från flera taggar vid behov, även tillsammans med en kategori"
+      max_list_length: "Antal ämnen som visas i varje lista (1–5)"
+      plugin_outlet: "Avancerad inställning för att ändra temakomponentens position"
